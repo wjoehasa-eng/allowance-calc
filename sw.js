@@ -3,7 +3,7 @@
    - 그 밖의 파일은 캐시 우선(없으면 네트워크) */
 'use strict';
 
-var CACHE_NAME = 'workday-allowance-v1';
+var CACHE_NAME = 'workday-allowance-v2';
 var APP_SHELL = [
   './',
   './index.html',
